@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — Mirra</title>
+<style>
+  :root { --void:#1a1428; --surface:#2a2540; --rim:#3a3050; --pearl:#d8d2e8; --silver:#9890b0; --lilac:#b89de0; --gold:#d4af37; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--void); color: var(--pearl); font-family: Georgia, serif; line-height: 1.7; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 60px 24px 120px; }
+  .back { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: var(--silver); text-decoration: none; text-transform: uppercase; }
+  .back:hover { color: var(--gold); }
+  h1 { font-size: 36px; font-weight: 300; font-style: italic; color: var(--pearl); margin: 40px 0 12px; }
+  .effective { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--silver); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 40px; }
+  h2 { font-size: 15px; font-weight: 500; color: var(--gold); margin: 32px 0 12px; letter-spacing: 2px; text-transform: uppercase; font-family: 'IBM Plex Mono', monospace; }
+  h3 { font-size: 16px; font-weight: 400; color: var(--lilac); margin: 20px 0 8px; font-style: italic; }
+  p { margin-bottom: 14px; font-size: 16px; color: var(--pearl); }
+  ul { margin: 0 0 16px 24px; }
+  li { margin-bottom: 8px; font-size: 16px; color: var(--pearl); }
+  a { color: var(--lilac); }
+  a:hover { color: var(--gold); }
+  strong { color: var(--pearl); }
+  code { font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: var(--lilac); background: var(--surface); padding: 2px 6px; border-radius: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="index.html">&larr; Back to Mirra</a>
+<h1>Privacy Policy</h1>
+<div class="effective">Effective date: December 3, 2026</div>
+
+<p>Mirra is designed to be a quiet, private place. This document explains in plain language what information Mirra collects, why, where it goes, and what you can do about it. We don't use marketing euphemisms here.</p>
+
+<h2>Who we are</h2>
+<p>Mirra is built and maintained by Herman Agbagah. If you have any questions about this policy, email <a href="mailto:agbagahherman19@gmail.com">agbagahherman19@gmail.com</a>.</p>
+
+<h2>What stays on your device only</h2>
+<p>If you use Mirra without creating an account, <strong>everything stays on your phone</strong>. We do not have a copy of:</p>
+<ul>
+  <li>Your emotional check-in entries, notes, intensities, tags, body signals, activities, or location labels</li>
+  <li>Any video journals you record (these are only ever saved to your phone's storage)</li>
+  <li>Your voice reflections (transcribed on-device, never uploaded as audio)</li>
+  <li>Your letters to your future self</li>
+  <li>Your replies to past-self entries</li>
+  <li>Your settings and preferences</li>
+  <li>Your app-open streak and usage counters</li>
+</ul>
+<p>All of this is stored in your phone's app storage, accessible only to Mirra. If you uninstall the app, it's gone.</p>
+
+<h2>What goes to the cloud (only if you sign in)</h2>
+<p>Creating a Mirra account is optional. The only reason to create one is so your entries sync across devices if you reinstall or switch phones.</p>
+<p>When you sign in with email + password, the following is sent to our hosting provider, <strong>Supabase</strong> (which runs on Amazon Web Services):</p>
+<ul>
+  <li>Your email address (for sign-in)</li>
+  <li>A securely hashed version of your password (we never see the plaintext)</li>
+  <li>Your check-in entries, as described above</li>
+</ul>
+<p>Your data is stored in a database with row-level security — technically, it is scoped to your user ID so no other Mirra user can read it. We do not sell this data, share it with advertisers, or use it to train any model.</p>
+
+<h2>Anonymous Echoes</h2>
+<p>Mirra has an "Echoes" feature where you can share a short feeling (max 140 characters) anonymously with other users, and resonate with theirs. When you post an echo:</p>
+<ul>
+  <li>The text you wrote, the associated emotion, and a color are sent to Supabase and visible to other Mirra users</li>
+  <li>Your account, email, or any identifying information is <strong>not</strong> attached to the echo</li>
+  <li>Echoes cannot be traced back to you</li>
+</ul>
+<p>You can opt out of ever seeing or posting echoes from Settings &rarr; Privacy.</p>
+
+<h2>AI reflections</h2>
+<p>Mirra uses Anthropic's Claude AI model to generate short written reflections on your entries ("Mirror Mode", "Ask Mirra"). When you trigger one of these features:</p>
+<ul>
+  <li>The relevant recent entries and your question are sent through our edge function to Anthropic's API</li>
+  <li>Anthropic processes the request and returns a reflection, which is shown to you</li>
+  <li>Per <a href="https://www.anthropic.com/legal/commercial-terms">Anthropic's commercial terms</a>, your content is not used to train models</li>
+  <li>If you are not signed in, these features still work — the request goes through our edge function without identifying you</li>
+</ul>
+<p>Rate limits apply (20 AI calls per day per device) to keep the feature affordable.</p>
+
+<h2>Notifications</h2>
+<p>Mirra sends local notifications scheduled by your device: morning and evening reminders at times you set, a Sunday weekly reflection, and unlock alerts for your future-self letters. These are scheduled entirely on your phone — nothing is sent to a push server. If you deny notification permission, Mirra still works; you just won't get reminders.</p>
+
+<h2>Analytics and advertising</h2>
+<p>None. Mirra does not use Google Analytics, Firebase Analytics, Mixpanel, or any third-party analytics SDK. Mirra does not display ads, and there is no advertising SDK in the app. We have no third-party tracking.</p>
+
+<h2>Permissions</h2>
+<p>Mirra requests the following Android permissions, and here is why each is needed:</p>
+<ul>
+  <li><strong>Camera</strong> — only when you tap "Record" on the video-journal screen</li>
+  <li><strong>Microphone</strong> — for voice-conversation mode and video recording</li>
+  <li><strong>Notifications</strong> — to deliver the reminders described above</li>
+  <li><strong>Internet</strong> — to sync entries (if signed in), fetch echoes, and use AI reflections</li>
+  <li><strong>Vibrate</strong> — for notification vibration patterns</li>
+</ul>
+<p>Mirra does not access your contacts, location, call logs, SMS, photos, or any other sensitive data.</p>
+
+<h2>Children</h2>
+<p>Mirra is not directed to children under 13. If you believe a child has provided personal information through Mirra, email <a href="mailto:agbagahherman19@gmail.com">agbagahherman19@gmail.com</a> and we'll delete the account.</p>
+
+<h2>Your rights</h2>
+<p>You can at any time:</p>
+<ul>
+  <li><strong>Export your data</strong> — Settings &rarr; Your data &rarr; Export. Downloads a JSON of all your local entries.</li>
+  <li><strong>Clear your local data</strong> — Settings &rarr; Your data &rarr; Clear local data</li>
+  <li><strong>Delete your cloud account</strong> — Settings &rarr; Your data &rarr; Delete cloud account, or use the web form at <a href="delete-account.html">delete-account.html</a></li>
+  <li><strong>Request a copy of what we have</strong> — email <a href="mailto:agbagahherman19@gmail.com">agbagahherman19@gmail.com</a> from the address on your account</li>
+</ul>
+<p>Account deletion is irreversible and removes all your cloud entries, your authentication record, and any echoes you have ever posted.</p>
+
+<h2>Where your data is stored</h2>
+<p>Cloud data (for signed-in users) lives in Supabase's infrastructure, running on AWS servers. Mirra's edge functions run on Deno Deploy. Data is encrypted in transit via HTTPS and encrypted at rest by the underlying providers.</p>
+
+<h2>Changes to this policy</h2>
+<p>If we make meaningful changes, the "Effective date" above will change and we will surface the update in the app the next time you open it. Minor edits (typos, clarifications) may happen without notice.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions, data requests, or anything else: <a href="mailto:agbagahherman19@gmail.com">agbagahherman19@gmail.com</a>.</p>
+
+</div>
+</body>
+</html>
